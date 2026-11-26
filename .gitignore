@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Jupyter / Notebooks
+.ipynb_checkpoints/
+
+# Secretos y configuracion local
+.env
+.env.*
+!.env.example
+
+# Datos reales de bancos y archivos sensibles (NUNCA subir a Git)
+data/**/*
+!data/**/.gitkeep
+datos_carga/
+layouts/**/*.xlsx
+layouts/**/*.xls
+!layouts/**/.gitkeep
+
+# Salidas generadas, reportes y backups locales
+output_origen/
+output_validacion/
+output_transformacion/
+output_estandarizado/
+output_layouts/
+respuestas_bancos/
+backups/
+*.reporte_carga.xlsx
+*.estandarizado.xlsx
+
+# Empaquetados temporales
+*.zip
